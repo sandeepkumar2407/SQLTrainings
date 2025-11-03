@@ -1,0 +1,423 @@
+Branch Table:
+
+INSERT into Branch(BranchName,BAddress,IFSC_Code) Values('Bellanduru','Sy No 79/4,Ground Floor,Opposite to Cloud Nine','BUGB00001234')
+INSERT into Branch(BranchName,BAddress,IFSC_Code) Values('JP Nagar','17/2,24th Main Rd,Sarakki Kere','BUGB00001324')
+INSERT into Branch(BranchName,BAddress,IFSC_Code) Values('AECS Layout','AECS Layout Main Road,AECS C Block,Brookefield','BUGB00001432')
+INSERT into Branch(BranchName,BAddress,IFSC_Code) Values('Indranagar','548/D, Chinamaya Mission Hospital Road','BUGB00002413')
+
+
+
+User Table: 
+
+[
+  {
+    "userName": "Sandeep Kumar Reddy M",
+    "doB": "1995-03-12",
+    "uAddress": "Hyderabad, Telangana, India",
+    "gender": "Male",
+    "mobile": "9876501234",
+    "email": "sandeep.reddy@example.com",
+    "panCard": "ABCDE1234F",
+    "aadharCard": "435612348901"
+  },
+  {
+    "userName": "Shashank K N",
+    "doB": "1994-07-25",
+    "uAddress": "Bengaluru, Karnataka, India",
+    "gender": "Male",
+    "mobile": "9876501235",
+    "email": "shashank.kn@example.com",
+    "panCard": "BCDEF2345G",
+    "aadharCard": "435612348902"
+  },
+  {
+    "userName": "Dhiveashwar N K",
+    "doB": "1996-05-14",
+    "uAddress": "Chennai, Tamil Nadu, India",
+    "gender": "Male",
+    "mobile": "9876501236",
+    "email": "dhiveashwar.nk@example.com",
+    "panCard": "CDEFG3456H",
+    "aadharCard": "435612348903"
+  },
+  {
+    "userName": "Isha V Rao",
+    "doB": "1998-11-22",
+    "uAddress": "Udupi, Karnataka, India",
+    "gender": "Female",
+    "mobile": "9876501237",
+    "email": "isha.rao@example.com",
+    "panCard": "DEFGH4567I",
+    "aadharCard": "435612348904"
+  },
+  {
+    "userName": "Kaushik S",
+    "doB": "1997-01-19",
+    "uAddress": "Mysuru, Karnataka, India",
+    "gender": "Male",
+    "mobile": "9876501238",
+    "email": "kaushik.s@example.com",
+    "panCard": "EFGHI5678J",
+    "aadharCard": "435612348905"
+  },
+  {
+    "userName": "Monisha S",
+    "doB": "1999-08-09",
+    "uAddress": "Coimbatore, Tamil Nadu, India",
+    "gender": "Female",
+    "mobile": "9876501239",
+    "email": "monisha.s@example.com",
+    "panCard": "FGHIJ6789K",
+    "aadharCard": "435612348906"
+  },
+  {
+    "userName": "Sudhanva S",
+    "doB": "1995-12-31",
+    "uAddress": "Hubballi, Karnataka, India",
+    "gender": "Male",
+    "mobile": "9876501240",
+    "email": "sudhanva.s@example.com",
+    "panCard": "GHIJK7890L",
+    "aadharCard": "435612348907"
+  },
+  {
+    "userName": "Prajna Shetty",
+    "doB": "1998-04-18",
+    "uAddress": "Mangalore, Karnataka, India",
+    "gender": "Female",
+    "mobile": "9876501241",
+    "email": "prajna.shetty@example.com",
+    "panCard": "HIJKL8901M",
+    "aadharCard": "435612348908"
+  },
+  {
+    "userName": "Rishabh R",
+    "doB": "1996-10-02",
+    "uAddress": "Bengaluru, Karnataka, India",
+    "gender": "Male",
+    "mobile": "9876501242",
+    "email": "rishabh.r@example.com",
+    "panCard": "IJKLM9012N",
+    "aadharCard": "435612348909"
+  },
+  {
+    "userName": "Sanjay",
+    "doB": "1995-06-16",
+    "uAddress": "Chennai, Tamil Nadu, India",
+    "gender": "Male",
+    "mobile": "9876501243",
+    "email": "sanjay@example.com",
+    "panCard": "JKLMN0123O",
+    "aadharCard": "435612348910"
+  },
+  {
+    "userName": "Raghavendra",
+    "doB": "1993-09-20",
+    "uAddress": "Bengaluru, Karnataka, India",
+    "gender": "Male",
+    "mobile": "9876501244",
+    "email": "raghavendra@example.com",
+    "panCard": "KLMNO1234P",
+    "aadharCard": "435612348911"
+  },
+  {
+    "userName": "Akshat",
+    "doB": "1999-02-27",
+    "uAddress": "Mumbai, Maharashtra, India",
+    "gender": "Male",
+    "mobile": "9876501245",
+    "email": "akshat@example.com",
+    "panCard": "LMNOP2345Q",
+    "aadharCard": "435612348912"
+  },
+  {
+    "userName": "Arnav",
+    "doB": "2000-10-11",
+    "uAddress": "Delhi, India",
+    "gender": "Male",
+    "mobile": "9876501246",
+    "email": "arnav@example.com",
+    "panCard": "MNOPQ3456R",
+    "aadharCard": "435612348913"
+  },
+  {
+    "userName": "Dhruv",
+    "doB": "2001-03-30",
+    "uAddress": "Pune, Maharashtra, India",
+    "gender": "Male",
+    "mobile": "9876501247",
+    "email": "dhruv@example.com",
+    "panCard": "NOPQR4567S",
+    "aadharCard": "435612348914"
+  },
+  {
+    "userName": "Chiranth",
+    "doB": "1997-07-07",
+    "uAddress": "Bengaluru, Karnataka, India",
+    "gender": "Male",
+    "mobile": "9876501248",
+    "email": "chiranth@example.com",
+    "panCard": "OPQRS5678T",
+    "aadharCard": "435612348915"
+  },
+  {
+    "userName": "Abhishek",
+    "doB": "1996-09-15",
+    "uAddress": "Bengaluru, Karnataka, India",
+    "gender": "Male",
+    "mobile": "9876501249",
+    "email": "abhishek@example.com",
+    "panCard": "PQRST6789U",
+    "aadharCard": "435612348916"
+  }
+]
+
+
+
+
+
+Accounts:
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (108, 'Savings', 10000.00, 'BUGB00001234', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (108, 'Current', 5000.00, 'BUGB00001234', 'Closed');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (108, 'Fixed Deposit', 50000.00, 'BUGB00001234', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (112, 'Savings', 10000.00, 'BUGB00001234', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (112, 'Current', 5000.00, 'BUGB00001234', 'Block');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (112, 'Fixed Deposit', 50000.00, 'BUGB00001234', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (116, 'Savings', 10000.00, 'BUGB00001234', 'Closed');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (116, 'Current', 5000.00, 'BUGB00001234', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (116, 'Fixed Deposit', 50000.00, 'BUGB00001234', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (121, 'Savings', 10000.00, 'BUGB00001234', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (121, 'Current', 5000.00, 'BUGB00001234', 'Block');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (121, 'Fixed Deposit', 50000.00, 'BUGB00001234', 'Closed');
+
+
+-- Branch: BUGB00001324 (Users: 109, 113, 117, 122)
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (109, 'Savings', 10000.00, 'BUGB00001324', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (109, 'Current', 5000.00, 'BUGB00001324', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (109, 'Fixed Deposit', 50000.00, 'BUGB00001324', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (113, 'Savings', 10000.00, 'BUGB00001324', 'Block');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (113, 'Current', 5000.00, 'BUGB00001324', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (113, 'Fixed Deposit', 50000.00, 'BUGB00001324', 'Closed');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (117, 'Savings', 10000.00, 'BUGB00001324', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (117, 'Current', 5000.00, 'BUGB00001324', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (117, 'Fixed Deposit', 50000.00, 'BUGB00001324', 'Closed');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (122, 'Savings', 10000.00, 'BUGB00001324', 'Closed');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (122, 'Current', 5000.00, 'BUGB00001324', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (122, 'Fixed Deposit', 50000.00, 'BUGB00001324', 'Active');
+
+
+-- Branch: BUGB00001432 (Users: 110, 114, 118, 123)
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (110, 'Savings', 10000.00, 'BUGB00001432', 'Block');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (110, 'Current', 5000.00, 'BUGB00001432', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (110, 'Fixed Deposit', 50000.00, 'BUGB00001432', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (114, 'Savings', 10000.00, 'BUGB00001432', 'Closed');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (114, 'Current', 5000.00, 'BUGB00001432', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (114, 'Fixed Deposit', 50000.00, 'BUGB00001432', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (118, 'Savings', 10000.00, 'BUGB00001432', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (118, 'Current', 5000.00, 'BUGB00001432', 'Block');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (118, 'Fixed Deposit', 50000.00, 'BUGB00001432', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (123, 'Savings', 10000.00, 'BUGB00001432', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (123, 'Current', 5000.00, 'BUGB00001432', 'Closed');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (123, 'Fixed Deposit', 50000.00, 'BUGB00001432', 'Active');
+
+
+-- Branch: BUGB00002413 (Users: 111, 115, 120, 124)
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (111, 'Savings', 10000.00, 'BUGB00002413', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (111, 'Current', 5000.00, 'BUGB00002413', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (111, 'Fixed Deposit', 50000.00, 'BUGB00002413', 'Closed');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (115, 'Savings', 10000.00, 'BUGB00002413', 'Block');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (115, 'Current', 5000.00, 'BUGB00002413', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (115, 'Fixed Deposit', 50000.00, 'BUGB00002413', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (120, 'Savings', 10000.00, 'BUGB00002413', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (120, 'Current', 5000.00, 'BUGB00002413', 'Closed');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (120, 'Fixed Deposit', 50000.00, 'BUGB00002413', 'Active');
+
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (124, 'Savings', 10000.00, 'BUGB00002413', 'Active');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (124, 'Current', 5000.00, 'BUGB00002413', 'Block');
+INSERT INTO Account (UserId, AccType, Balance, IFSC_Code, AccountStatus) VALUES (124, 'Fixed Deposit', 50000.00, 'BUGB00002413', 'Active');
+
+
+
+
+
+Transactions:
+
+INSERT INTO Transactions (TransacType, Amount, TransacStatus, AccNo, ToAcc, Comments) VALUES
+('Credit', 2500.00, 'Completed', 1000008, NULL, 'Salary credited'),
+('Debit', 800.00, 'Completed', 1000008, NULL, 'ATM withdrawal'),
+('Transfer', 1500.00, 'Completed', 1000008, 1000011, 'Rent payment'),
+
+('Credit', 3000.00, 'Completed', 1000011, NULL, 'Refund from merchant'),
+('Transfer', 1000.00, 'Completed', 1000011, 1000014, 'Send to friend'),
+('Debit', 500.00, 'Pending', 1000011, NULL, 'Online shopping'),
+
+('Transfer', 2000.00, 'Completed', 1000014, 1000017, 'Send to relative'),
+('Credit', 2200.00, 'Completed', 1000014, NULL, 'UPI received'),
+('Debit', 700.00, 'Completed', 1000014, NULL, 'Electricity bill'),
+
+('Credit', 1800.00, 'Completed', 1000017, NULL, 'Interest credited'),
+('Transfer', 1200.00, 'Completed', 1000017, 1000020, 'Family transfer'),
+('Debit', 600.00, 'Failed', 1000017, NULL, 'Failed online payment'),
+
+('Credit', 4500.00, 'Completed', 1000020, NULL, 'Bonus credited'),
+('Debit', 1000.00, 'Completed', 1000020, NULL, 'Groceries'),
+('Transfer', 2000.00, 'Completed', 1000020, 1000023, 'Transfer to friend'),
+
+('Credit', 3200.00, 'Completed', 1000023, NULL, 'Interest credit'),
+('Transfer', 900.00, 'Completed', 1000023, 1000026, 'Gift transfer'),
+('Debit', 700.00, 'Completed', 1000023, NULL, 'Recharge'),
+
+('Credit', 2800.00, 'Completed', 1000026, NULL, 'Reversal from merchant'),
+('Transfer', 1500.00, 'Completed', 1000026, 1000029, 'UPI transfer'),
+('Debit', 600.00, 'Completed', 1000026, NULL, 'Fuel payment'),
+
+('Transfer', 1000.00, 'Completed', 1000029, 1000032, 'Rent sharing'),
+('Credit', 1700.00, 'Completed', 1000029, NULL, 'Refund received'),
+('Debit', 800.00, 'Completed', 1000029, NULL, 'Restaurant expense'),
+
+('Credit', 2200.00, 'Completed', 1000032, NULL, 'Salary credited'),
+('Transfer', 1200.00, 'Completed', 1000032, 1000035, 'Send to sibling'),
+('Debit', 500.00, 'Failed', 1000032, NULL, 'Failed recharge'),
+
+('Credit', 3500.00, 'Completed', 1000035, NULL, 'Bonus'),
+('Debit', 1200.00, 'Completed', 1000035, NULL, 'Bill payment'),
+('Transfer', 800.00, 'Completed', 1000035, 1000038, 'Transfer to friend'),
+
+('Credit', 2600.00, 'Completed', 1000038, NULL, 'Interest credit'),
+('Debit', 700.00, 'Completed', 1000038, NULL, 'Utility payment'),
+('Transfer', 900.00, 'Completed', 1000038, 1000041, 'Send to family'),
+
+('Credit', 1900.00, 'Completed', 1000041, NULL, 'UPI credit'),
+('Transfer', 1100.00, 'Completed', 1000041, 1000044, 'Rent transfer'),
+('Debit', 500.00, 'Completed', 1000041, NULL, 'Online purchase'),
+
+('Credit', 2100.00, 'Completed', 1000044, NULL, 'Interest credited'),
+('Debit', 800.00, 'Pending', 1000044, NULL, 'Card payment'),
+('Transfer', 700.00, 'Completed', 1000044, 1000047, 'UPI send'),
+
+('Credit', 2800.00, 'Completed', 1000047, NULL, 'Cash deposit'),
+('Transfer', 900.00, 'Completed', 1000047, 1000050, 'Friend transfer'),
+('Debit', 600.00, 'Completed', 1000047, NULL, 'Groceries'),
+
+('Credit', 2000.00, 'Completed', 1000050, NULL, 'Interest credited'),
+('Transfer', 1100.00, 'Completed', 1000050, 1000053, 'UPI send'),
+('Debit', 700.00, 'Completed', 1000050, NULL, 'Bill payment'),
+
+('Credit', 3100.00, 'Completed', 1000053, NULL, 'Salary credited'),
+('Debit', 900.00, 'Completed', 1000053, NULL, 'Online shopping'),
+('Transfer', 1200.00, 'Completed', 1000053, 1000008, 'Send to friend'),
+
+-- a few cross transactions to ensure each appears multiple times as receiver
+('Transfer', 950.00, 'Completed', 1000014, 1000020, 'Extra transfer'),
+('Transfer', 1300.00, 'Completed', 1000023, 1000035, 'Transfer link'),
+('Transfer', 750.00, 'Completed', 1000041, 1000029, 'Friend repay'),
+('Transfer', 1800.00, 'Completed', 1000047, 1000011, 'Cash to friend'),
+('Transfer', 950.00, 'Completed', 1000026, 1000044, 'Family gift'),
+('Transfer', 1050.00, 'Completed', 1000038, 1000050, 'Balance transfer'),
+('Transfer', 700.00, 'Completed', 1000053, 1000032, 'Return payment');
+
+
+
+Staff:
+
+[
+  {
+    "empName": "Ramesh Gowda",
+    "empRole": "BranchManager",
+    "empMobile": "9876501001",
+    "empEmail": "ramesh.gowda@bub.com",
+    "branchId": 11
+  },
+  {
+    "empName": "Priya Menon",
+    "empRole": "Staff",
+    "empMobile": "9876501002",
+    "empEmail": "priya.menon@bub.com",
+    "branchId": 11
+  },
+  {
+    "empName": "Suhas N",
+    "empRole": "Staff",
+    "empMobile": "9876501003",
+    "empEmail": "suhas.n@bub.com",
+    "branchId": 11
+  },
+
+  {
+    "empName": "Meena R",
+    "empRole": "BranchManager",
+    "empMobile": "9876501004",
+    "empEmail": "meena.r@bub.com",
+    "branchId": 12
+  },
+  {
+    "empName": "Arjun Shetty",
+    "empRole": "Staff",
+    "empMobile": "9876501005",
+    "empEmail": "arjun.shetty@bub.com",
+    "branchId": 12
+  },
+  {
+    "empName": "Kavya Rao",
+    "empRole": "Staff",
+    "empMobile": "9876501006",
+    "empEmail": "kavya.rao@bub.com",
+    "branchId": 12
+  },
+
+  {
+    "empName": "Vikram Patil",
+    "empRole": "BranchManager",
+    "empMobile": "9876501007",
+    "empEmail": "vikram.patil@bub.com",
+    "branchId": 13
+  },
+  {
+    "empName": "Neha Joshi",
+    "empRole": "Staff",
+    "empMobile": "9876501008",
+    "empEmail": "neha.joshi@bub.com",
+    "branchId": 13
+  },
+  {
+    "empName": "Rohit Deshmukh",
+    "empRole": "Staff",
+    "empMobile": "9876501009",
+    "empEmail": "rohit.deshmukh@bub.com",
+    "branchId": 13
+  },
+
+  {
+    "empName": "Sandeep Reddy",
+    "empRole": "BranchManager",
+    "empMobile": "9876501010",
+    "empEmail": "sandeep.reddy@bub.com",
+    "branchId": 14
+  },
+  {
+    "empName": "Divya Krishnan",
+    "empRole": "Staff",
+    "empMobile": "9876501011",
+    "empEmail": "divya.krishnan@bub.com",
+    "branchId": 14
+  },
+  {
+    "empName": "Abhinav K",
+    "empRole": "Staff",
+    "empMobile": "9876501012",
+    "empEmail": "abhinav.k@bub.com",
+    "branchId": 14
+  }
+]
